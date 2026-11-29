@@ -1,0 +1,8 @@
+using Page access token derived from FB_PAGE_TOKEN
+upload session started, video_id 4439890642988783
+upload response: {'success': True, 'message': 'Upload Successful. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.'}
+finish response: {'success': True, 'message': 'Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.', 'post_id': '1512037790989536'}
+status: upload_complete
+status: processing
+status: ready
+Facebook Reel is live.
