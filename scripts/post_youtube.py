@@ -6,7 +6,7 @@ Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"""
 import os, sys, json, urllib.request, urllib.parse, urllib.error
 
 ep = sys.argv[1]
-secrets = [os.environ.get(k, "") for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")]
+secrets = [os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")]
 def red(s):
     for v in secrets:
         if v: s = s.replace(v, "***")
@@ -19,7 +19,7 @@ def call(req):
         print("HTTP", e.code, red(e.read().decode()[:600])); sys.exit(1)
 
 cid, csec, rt = secrets
-print("client_id len", len(cid), "starts", repr(cid[:14]), "ends", repr(cid[-24:]), "secret len", len(csec), "refresh len", len(rt))
+print("lens", len(cid), len(csec), len(rt))
 if not all(secrets): print("Missing YT_* secrets"); sys.exit(1)
 _, _, b = call(urllib.request.Request("https://oauth2.googleapis.com/token", data=urllib.parse.urlencode(
     {"client_id": cid, "client_secret": csec, "refresh_token": rt, "grant_type": "refresh_token"}).encode()))
