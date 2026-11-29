@@ -19,6 +19,7 @@ def call(req):
         print("HTTP", e.code, red(e.read().decode()[:600])); sys.exit(1)
 
 cid, csec, rt = secrets
+print("client_id len", len(cid), "starts", repr(cid[:14]), "ends", repr(cid[-24:]), "secret len", len(csec), "refresh len", len(rt))
 if not all(secrets): print("Missing YT_* secrets"); sys.exit(1)
 _, _, b = call(urllib.request.Request("https://oauth2.googleapis.com/token", data=urllib.parse.urlencode(
     {"client_id": cid, "client_secret": csec, "refresh_token": rt, "grant_type": "refresh_token"}).encode()))
