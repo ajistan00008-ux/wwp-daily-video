@@ -1,0 +1,7 @@
+container 18114720353353276
+status: IN_PROGRESS In Progress: Media is still being processed.
+status: IN_PROGRESS In Progress: Media is still being processed.
+status: IN_PROGRESS In Progress: Media is still being processed.
+status: IN_PROGRESS In Progress: Media is still being processed.
+status: FINISHED Finished: Media has been uploaded and it is ready to be published.
+DRY RUN OK: Instagram accepted the video; not published.
