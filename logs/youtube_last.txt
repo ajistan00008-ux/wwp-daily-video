@@ -1,5 +1,3 @@
-lens 72 72 127
-HTTP 401 {
-  "error": "invalid_client",
-  "error_description": "The provided client secret is invalid."
-}
+lens 72 35 127
+Got access token.
+DRY RUN OK: YouTube credentials work; nothing uploaded.
