@@ -1,5 +1,5 @@
-client_id len 74 starts '325241320805-9' ends '.googleusercontent.com\n\n' secret len 72 refresh len 127
+lens 72 72 127
 HTTP 401 {
   "error": "invalid_client",
-  "error_description": "The OAuth client was not found."
+  "error_description": "The provided client secret is invalid."
 }
