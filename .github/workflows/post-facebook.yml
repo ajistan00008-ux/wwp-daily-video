@@ -1,0 +1,30 @@
+name: Post episode to Facebook
+on:
+  push:
+    branches: [main]
+    paths: ['ep*/facebook.txt']
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode folder, e.g. ep11'
+        required: true
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find episode
+        id: ep
+        run: |
+          if [ -n "${{ github.event.inputs.episode }}" ]; then
+            echo "name=${{ github.event.inputs.episode }}" >> "$GITHUB_OUTPUT"
+          else
+            f=$(git diff --name-only HEAD~1 HEAD | grep -E '^ep[0-9]+/facebook.txt$' | head -1)
+            echo "name=${f%%/*}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Post Reel
+        if: steps.ep.outputs.name != ''
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 scripts/post_facebook.py "${{ steps.ep.outputs.name }}"
