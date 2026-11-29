@@ -1,0 +1,44 @@
+name: Post episode to YouTube
+on:
+  push:
+    branches: [main]
+    paths: ['ep*/youtube.txt']
+  workflow_dispatch:
+    inputs:
+      episode: {description: 'Episode folder, e.g. ep11', required: true}
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Find episode
+        id: ep
+        run: |
+          if [ -n "${{ github.event.inputs.episode }}" ]; then
+            echo "name=${{ github.event.inputs.episode }}" >> "$GITHUB_OUTPUT"
+          else
+            f=$(git show --name-only --pretty= HEAD | grep -E '^ep[0-9]+/youtube.txt$' | head -1)
+            echo "name=${f%%/*}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload Short
+        if: steps.ep.outputs.name != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p logs
+          python3 scripts/post_youtube.py "${{ steps.ep.outputs.name }}" 2>&1 | tee logs/youtube_last.txt
+          exit ${PIPESTATUS[0]}
+      - name: Save log
+        if: always() && steps.ep.outputs.name != ''
+        run: |
+          git config user.name "wwp-bot"; git config user.email "bot@users.noreply.github.com"
+          git add logs/youtube_last.txt || true
+          git commit -m "youtube log" || true
+          git pull --rebase -q || true
+          git push || true
