@@ -28,6 +28,7 @@ cap_file = f"{ep}/instagram.txt"
 if not os.path.exists(cap_file):
     print("no instagram.txt, skipping"); sys.exit(0)
 caption = open(cap_file, encoding="utf-8").read().strip()
+DRY = caption.startswith("DRYRUN")
 base = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{ep}"
 params = {"media_type": "REELS", "video_url": f"{base}/video.mp4",
           "caption": caption, "share_to_feed": "true"}
@@ -43,6 +44,8 @@ for i in range(60):
     if s.get("status_code") in ("ERROR", "EXPIRED"): sys.exit("container failed: " + json.dumps(s))
 else:
     sys.exit("timed out waiting for container")
+if DRY:
+    print("DRY RUN OK: Instagram accepted the video; not published."); sys.exit(0)
 p = call(f"{IG_ID}/media_publish", {"creation_id": cid})
 print("published media id", p.get("id"))
 print("Instagram Reel is live.")
