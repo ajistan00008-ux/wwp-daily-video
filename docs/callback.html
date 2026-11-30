@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World Without Passport - Connected</title>
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;color:#222}</style></head><body>
+<h1>World Without Passport</h1><p id="m">Checking TikTok response...</p>
+<script>
+var p=new URLSearchParams(location.search),m=document.getElementById("m");
+if(p.get("code")){m.textContent="TikTok account authorised. You can close this page; the owner's channel is now connected.";}
+else if(p.get("error")){m.textContent="Authorisation was not completed: "+p.get("error");}
+else{m.textContent="Nothing to show. Start from the Connect page.";}
+</script></body></html>

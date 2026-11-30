@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World Without Passport - Connect TikTok</title>
+<style>body{font-family:system-ui,Arial,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;color:#222}a.btn{display:inline-block;background:#fe2c55;color:#fff;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:600}small{color:#666}</style></head><body>
+<h1>World Without Passport</h1>
+<p>Owner sign-in. This page lets the channel owner authorise his own TikTok account so his daily travel Shorts can be posted to it.</p>
+<p><a class="btn" id="go" href="#">Connect TikTok</a></p>
+<p><small>Uses TikTok Login Kit (user.info.basic) and the Content Posting API. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></small></p>
+<script>
+var s=Math.random().toString(36).slice(2);try{sessionStorage.setItem("st",s)}catch(e){}
+document.getElementById("go").href="https://www.tiktok.com/v2/auth/authorize/?client_key=awc1kli6n1bobpl6&scope=user.info.basic,video.upload,video.publish&response_type=code&redirect_uri="+encodeURIComponent("https://ajistan00008-ux.github.io/wwp-daily-video/callback.html")+"&state="+s;
+</script></body></html>
