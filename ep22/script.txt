@@ -1,0 +1,9 @@
+HOOK|bm_george|A country with more sheep than people, and a world first for women's votes!
+INTRO|bf_emma|Hi everyone, I'm Lila! Welcome to New Zealand, a land of glowing lakes, green hills, and winding rivers!
+INTRO2|bm_george|And I'm Sam! Here are three amazing facts that will blow your mind!
+FACT1|bf_emma|Fact one! New Zealand has more than twenty-three million sheep, but only about five million people! That's roughly four and a half sheep for every person! Wow!
+FACT2|bm_george|Fact two! In eighteen ninety-three, New Zealand became the first self-governing country to let all adult women vote! Amazing!
+FACT3|bf_emma|Fact three! The Maori name for the country, Aotearoa, is often translated as the land of the long white cloud! Beautiful!
+IMAGERY|bm_george|Picture yourself beside a mirror-still lake, with snowy mountains glowing in the morning light. Pure magic!
+CLOSE|bf_emma|And here's a clue for the next country! Snowy peaks, a mighty glacier, and cosy mountain villages!
+CLOSE2|bm_george|Do you know this country? Comment its name below, and hit follow, so you never miss an adventure! See you soon!
