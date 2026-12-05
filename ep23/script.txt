@@ -1,0 +1,9 @@
+HOOK|bm_george|A tiny country with four languages and the longest railway tunnel on Earth!
+INTRO|bf_isabella|Hi everyone, I'm Isabella! Welcome to Switzerland, a land of snowy peaks, sparkling lakes, and cosy mountain villages!
+INTRO2|bm_george|And I'm Sam! Here are three amazing facts that will blow your mind!
+FACT1|bf_isabella|Fact one! Switzerland has four national languages: German, French, Italian, and Romansh! Amazing!
+FACT2|bm_george|Fact two! The Gotthard Base Tunnel is fifty-seven kilometres long, the longest railway tunnel in the world! Wow!
+FACT3|bf_isabella|Fact three! The Aletsch Glacier is about twenty-three kilometres long, the longest glacier in the Alps! Incredible!
+IMAGERY|bm_george|Picture yourself on a mountain trail, with a turquoise lake below and snowy peaks all around. Pure magic!
+CLOSE|bf_isabella|And here's a clue for the next country! Turquoise waterfalls, old walled cities by the sea, and over a thousand islands!
+CLOSE2|bm_george|Do you know this country? Comment its name below, and hit follow, so you never miss an adventure! See you soon!
