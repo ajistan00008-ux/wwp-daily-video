@@ -1,0 +1,9 @@
+HOOK|am_michael|Over a thousand islands, and a walled city you can walk all the way around!
+INTRO|af_heart|Hi everyone, I'm Maya! Welcome to Croatia, a land of turquoise waters, sunny islands, and ancient stone towns!
+INTRO2|am_michael|And I'm Alex! Here are three amazing facts that will blow your mind!
+FACT1|af_heart|Fact one! Croatia has over a thousand islands and islets scattered along its Adriatic coast! Amazing!
+FACT2|am_michael|Fact two! The walls around Dubrovnik are almost two kilometres long, and you can walk right along the top! Wow!
+FACT3|af_heart|Fact three! Plitvice Lakes has sixteen lakes linked by waterfalls, and it's a UNESCO World Heritage site! Incredible!
+IMAGERY|am_michael|Picture yourself on a sunny shore, with warm stone streets behind you and clear blue water ahead. Pure magic!
+CLOSE|af_heart|And here's a clue for the next country! Golden beaches, a lighthouse by the sea, and passionate flamenco dancing!
+CLOSE2|am_michael|Do you know this country? Comment its name below, and hit follow, so you never miss an adventure! See you soon!
